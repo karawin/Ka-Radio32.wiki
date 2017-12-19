@@ -1,5 +1,5 @@
 Welcome to the Ka-Radio32 wiki!
-HTML interface for the Wifi Webradio
+`HTML interface for the Wifi Webradio
 ____________________________________
 Any browser or wget can be used to send basic commands to the webradio.
 A command format is http://yourip/?command[&command]
@@ -190,5 +190,5 @@ sys.lcd("x")	: Change the lcd type to x on next reset
 sys.ledgpio		: Display the default Led GPIO
 sys.ledgpio("x"): Change the default Led GPIO (4) to x
 
-
+`
 
